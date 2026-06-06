@@ -1,0 +1,16 @@
+# 환경변수 (절대 커밋 금지)
+.env
+
+# 의존성
+node_modules/
+
+# ONNX 모델 (용량 큰 바이너리)
+*.onnx
+
+# 로그
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
