@@ -155,6 +155,6 @@ image: <파일>
 
 | score 범위 | status | safe |
 |-----------|--------|------|
-| 0.7 이상 | normal | true |
+| 0.75 이상 | normal | true |
 | 0.4 ~ 0.69 | warning | false |
 | 0.4 미만 | bad | false |
