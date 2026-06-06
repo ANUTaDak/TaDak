@@ -26,7 +26,7 @@ async function preprocessImage(buffer) {
 }
 
 function judge(score) {
-  if (score >= 0.7) return { status: 'normal',  label: '정상 타이어', safe: true  };
+  if (score >= 0.76) return { status: 'normal',  label: '정상 타이어', safe: true  };
   if (score >= 0.4) return { status: 'warning', label: '주의 필요',   safe: false };
   return               { status: 'bad',     label: '위험 타이어', safe: false };
 }
